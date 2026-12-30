@@ -26,7 +26,7 @@ PS1-style horror game made in one week by a team of four. I built enemy AI that 
 ## Right now
 - 🛰️ Building a Star Tracker Heater Manager in C++ and F Prime for SharkSat, CSULB's CubeSat team
 - 🤝 Serving as Vice President of SASE, after growing its social engagement 3,200% as Social Media Chair
-- 🧩 Practicing [algorithms in Python](https://github.com/Duckayy/neetcode-submissions)
+
 
 ## Toolbox
 **Languages:** Python, C++, C, C#, GDScript, JavaScript, TypeScript, SQL
