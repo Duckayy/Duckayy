@@ -22,7 +22,7 @@ Campaign, session and character tracker with no frameworks or dependencies. A th
 PS1-style horror game made in one week by a team of four. I built enemy AI that hears you through your real microphone.
 
 ## Hackathons
-| Project | What it does | My role | Result |
+| Project&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | What it does | My role | Result |
 |---|---|---|---|
 | **[InTouch](https://github.com/mawerb/beach9.0)**<br><img src="https://skillicons.dev/icons?i=react" width="24" alt="React" title="React">&nbsp;<img src="https://skillicons.dev/icons?i=flask" width="24" alt="Flask" title="Flask">&nbsp;<img src="https://skillicons.dev/icons?i=mongodb" width="24" alt="MongoDB" title="MongoDB"> | AR assistant that helps dementia patients recognize familiar faces | Frontend | **1st Place**, MongoDB track, BeachHacks 9.0 |
 | **[Kasama](https://github.com/mawerb/sasehack26)**<br><img src="https://skillicons.dev/icons?i=ts" width="24" alt="TypeScript" title="TypeScript"> | Agent that surfaces early care signals to families | Backend | **1st Place**, Social Impact track, SASEhack 2026 |
