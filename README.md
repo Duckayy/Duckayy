@@ -26,8 +26,26 @@ PS1-style horror game made in one week by a team of four. I built enemy AI that 
 - Serving as Vice President of SASE, after growing its social engagement 3,200% as Social Media Chair
 
 ## Toolbox
-**Languages:** Python, C++, C, C#, GDScript, JavaScript, TypeScript, SQL
-**Tools:** Godot, Unity, F Prime, React, MongoDB, PostgreSQL, Docker, Linux (WSL)
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=py" width="40" alt="Python" title="Python">
+<img src="https://skillicons.dev/icons?i=cpp" width="40" alt="C++" title="C++">
+<img src="https://skillicons.dev/icons?i=c" width="40" alt="C" title="C">
+<img src="https://skillicons.dev/icons?i=cs" width="40" alt="C#" title="C#">
+<img src="https://skillicons.dev/icons?i=js" width="40" alt="JavaScript" title="JavaScript">
+<img src="https://skillicons.dev/icons?i=ts" width="40" alt="TypeScript" title="TypeScript">
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=godot" width="40" alt="Godot" title="Godot">
+<img src="https://skillicons.dev/icons?i=unity" width="40" alt="Unity" title="Unity">
+<img src="https://skillicons.dev/icons?i=react" width="40" alt="React" title="React">
+<img src="https://skillicons.dev/icons?i=mongodb" width="40" alt="MongoDB" title="MongoDB">
+<img src="https://skillicons.dev/icons?i=postgres" width="40" alt="PostgreSQL" title="PostgreSQL">
+<img src="https://skillicons.dev/icons?i=docker" width="40" alt="Docker" title="Docker">
+<img src="https://skillicons.dev/icons?i=linux" width="40" alt="Linux (WSL)" title="Linux (WSL)">
+
+**Also:** GDScript, SQL, F Prime
 
 ## Contact
 [Portfolio](https://ashton-noah-legaspi-portfolio-86.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ashtonnoahlegaspi) · [Email](mailto:alegaspibusiness@gmail.com)
