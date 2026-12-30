@@ -2,8 +2,6 @@
 
 **CS @ CSULB Honors Program · Games & Systems · Open to internships**
 
-I build what I'd want to use, then look for people who want to build it with me.
-
 ## Featured projects
 
 ### [Airborne](https://github.com/Duckayy/airborne) · Godot, GDScript · *In progress*
