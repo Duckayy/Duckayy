@@ -28,13 +28,23 @@ PS1-style horror game made in one week by a team of four. I built enemy AI that 
 ## Toolbox
 **Languages**
 
-<p><img src="https://skillicons.dev/icons?i=py" width="40" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=cpp" width="40" alt="C++" title="C++"> <img src="https://skillicons.dev/icons?i=c" width="40" alt="C" title="C"> <img src="https://skillicons.dev/icons?i=cs" width="40" alt="C#" title="C#"> <img src="https://skillicons.dev/icons?i=js" width="40" alt="JavaScript" title="JavaScript"> <img src="https://skillicons.dev/icons?i=ts" width="40" alt="TypeScript" title="TypeScript"></p>
+<p><img src="https://skillicons.dev/icons?i=py" width="40" alt="Python" title="Python"> <img src="https://skillicons.dev/icons?i=cpp" width="40" alt="C++" title="C++"> <img src="https://skillicons.dev/icons?i=c" width="40" alt="C" title="C"> <img src="https://skillicons.dev/icons?i=cs" width="40" alt="C#" title="C#"> <img src="https://skillicons.dev/icons?i=js" width="40" alt="JavaScript" title="JavaScript"> <img src="https://skillicons.dev/icons?i=ts" width="40" alt="TypeScript" title="TypeScript"> &nbsp;GDScript, SQL</p>
 
-**Tools**
+**Frameworks**
 
-<p><img src="https://skillicons.dev/icons?i=godot" width="40" alt="Godot" title="Godot"> <img src="https://skillicons.dev/icons?i=unity" width="40" alt="Unity" title="Unity"> <img src="https://skillicons.dev/icons?i=react" width="40" alt="React" title="React"> <img src="https://skillicons.dev/icons?i=mongodb" width="40" alt="MongoDB" title="MongoDB"> <img src="https://skillicons.dev/icons?i=postgres" width="40" alt="PostgreSQL" title="PostgreSQL"> <img src="https://skillicons.dev/icons?i=docker" width="40" alt="Docker" title="Docker"> <img src="https://skillicons.dev/icons?i=linux" width="40" alt="Linux (WSL)" title="Linux (WSL)"></p>
+<p><img src="https://skillicons.dev/icons?i=react" width="40" alt="React" title="React"> &nbsp;F Prime</p>
 
-**Also:** GDScript, SQL, F Prime
+**Game Engines**
+
+<p><img src="https://skillicons.dev/icons?i=godot" width="40" alt="Godot" title="Godot"> <img src="https://skillicons.dev/icons?i=unity" width="40" alt="Unity" title="Unity"></p>
+
+**Databases**
+
+<p><img src="https://skillicons.dev/icons?i=mongodb" width="40" alt="MongoDB" title="MongoDB"> <img src="https://skillicons.dev/icons?i=postgres" width="40" alt="PostgreSQL" title="PostgreSQL"></p>
+
+**Tools & Platforms**
+
+<p><img src="https://skillicons.dev/icons?i=docker" width="40" alt="Docker" title="Docker"> <img src="https://skillicons.dev/icons?i=linux" width="40" alt="Linux (WSL)" title="Linux (WSL)"></p>
 
 ## Contact
 [Portfolio](https://ashton-noah-legaspi-portfolio-86.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ashtonnoahlegaspi) · [Email](mailto:alegaspibusiness@gmail.com)
