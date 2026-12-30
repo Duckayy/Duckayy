@@ -31,5 +31,5 @@ PS1-style horror game made in one week by a team of four. I built enemy AI that 
 **Languages:** Python, C++, C, C#, GDScript, JavaScript, TypeScript, SQL
 **Tools:** Godot, Unity, F Prime, React, MongoDB, PostgreSQL, Docker, Linux (WSL)
 
-## Say hi
+## Contact
 [Portfolio](https://ashton-noah-legaspi-portfolio-86.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ashtonnoahlegaspi) · [Email](mailto:alegaspibusiness@gmail.com)
